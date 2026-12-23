@@ -7,6 +7,8 @@ An interactive, single-page study site for Business Economics, Lectures 1–10 (
 - An endless practice generator with full working (46 question types)
 - Quizzes, flashcards, a formula sheet and common mark-losing traps
 - Keys for Problem Sets 1–5, the mock exam and the Level 6 practice paper, all hidden until you reveal them
-- An exam page with the format and a revision plan
+- An exam page with the format, the lecturer's exam advice, a revision plan and a countdown to the exam (6 January 2027)
 
 Everything is in `index.html`, including the maths rendering, so it works offline.
+
+Last audited against the lecture slides, problem-set solutions and exam papers on 23 December 2026.
